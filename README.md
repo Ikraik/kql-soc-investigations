@@ -25,14 +25,3 @@ All reports follow a consistent seven-section SOC structure designed for both te
 ## IOC Defanging Convention
 
 All malicious domains, URLs, IP addresses, and email addresses are defanged in prose and IOC tables (`[.]`, `hxxps://`) to prevent accidental clicks. Raw values are preserved inside fenced `kql` and command-line code blocks so queries remain directly executable and match original telemetry verbatim.
-
-## Repository Structure
-
-```text
-kql-soc-investigations/
-├── README.md
-└── reports/
-    ├── 01-clouthaus-account-compromise.md
-    ├── 02-valdoria-times-compromise.md
-    └── 03-jojos-hospital-ransomware.md
-```
